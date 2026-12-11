@@ -17,8 +17,6 @@ This repository includes a dedicated extension package for each browser:
 - `chrome/` — Chrome and Chromium-based browsers
 - `firefox/` — Firefox
 
-There is also a legacy root-level package kept for backwards compatibility. Prefer loading the browser-specific folders for new installs.
-
 ## Chrome
 
 1. Open `chrome://extensions`
@@ -28,9 +26,11 @@ There is also a legacy root-level package kept for backwards compatibility. Pref
 
 ## Firefox
 
-1. Open `about:addons`
-2. Click the gear menu and choose "Install Add-on From File..."
-3. Select the `firefox/manifest.json` file or load the unpacked `firefox/` folder
+1. Open `about:debugging#/runtime/this-firefox`
+2. Click "Load Temporary Add-on..."
+3. Select `firefox/manifest.json`
+
+Temporary add-ons are removed when Firefox closes. A permanent installation requires a Mozilla-signed add-on.
 
 ## Notes
 
